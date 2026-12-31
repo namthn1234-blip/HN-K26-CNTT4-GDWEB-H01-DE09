@@ -1,10 +1,10 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 09
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
+- **Họ tên:** Tạ Hoàng Nam
+- **Lớp:** Cntt4
+- **Link repository:**https://github.com/namthn1234-blip/HN-K26-CNTT4-GDWEB-H01-DE09.git
+- **Hệ điều hành (Windows/macOS):** Macos
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục khoanhkhac. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.

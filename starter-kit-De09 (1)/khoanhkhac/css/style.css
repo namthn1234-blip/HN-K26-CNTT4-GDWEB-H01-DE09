@@ -269,3 +269,65 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* Ảnh không tràn khỏi khung và luôn giữ tỉ lệ gốc */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+}
+
+/* Mobile: các phần tử trong header xếp dọc */
+.header-inner {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.main-nav,
+.main-nav ul,
+.social {
+  width: 100%;
+}
+
+.main-nav ul,
+.social {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Mobile-first: thẻ thường chiếm toàn hàng */
+.card {
+  flex-basis: 100%;
+}
+
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .main-nav,
+  .main-nav ul,
+  .social {
+    width: auto;
+  }
+
+  .main-nav ul,
+  .social {
+    flex-wrap: nowrap;
+  }
+
+  .card:not(.featured) {
+    flex-basis: 48%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card:not(.featured) {
+    flex-basis: 31%;
+  }
+}
